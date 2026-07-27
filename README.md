@@ -1,1 +1,1 @@
-<h1>Welcome to the django tuotorials</h1>
+<h2>Reservation page updated</h2>
